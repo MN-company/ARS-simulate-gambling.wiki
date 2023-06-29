@@ -1,1 +1,1 @@
-Welcome to the ARS-simulate-gambling wiki!
+Here are all the useful guides
