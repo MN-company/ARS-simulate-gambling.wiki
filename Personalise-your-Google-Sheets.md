@@ -13,13 +13,13 @@ However, if you also want to change the names of the sheets (user1, user2), you 
 If you want to add players, the process is a little more complex: 
 1. First, duplicate an existing Player Sheet so that all the formulas are the same.
 
-2. Customize the Dealer sheet by repeating the formulas of the "Bet" and "Return" cells as described above, but with a different name (user3, user4, etc.) or with a custom name (in this case, follow the procedure described above). 
+2. Customize the Dealer sheet by **repeating **the formulas of the **_"Bet"_** and **_"Return"_** cells as described above, but with a different name (user3, user4, etc.) or with a _custom name_ (in this case, follow the procedure described above). 
 
-3. Add the default values for the other players and adapt the defaultValue function by copying the pattern that the programme uses for the other players; in some cases, such as the "Bet" and "Return" cells, only the name of the sheet is changed, while the cells remain the same.
+3. Add the default values for the other players and adapt the defaultValue function by copying the pattern that the programme uses for the other players; in some cases, such as the _"Bet"_ and _"Return"_ cells, **only the name of the sheet is changed**, while the cells remain the same.
 
-4. Add all the strings for the new players, again just copy and paste each part, changing the cells, variable/function name and sheet name.
+4. Add all the strings for the new players, again **just copy and paste each part**, changing the cells, variable/function name and sheet name.
 
-5. Copy and paste a function "_calculateBalance_userN_" and change only the values that the function will load (T, R, S, Q).
+5. Copy and paste a function "_calculateBalance_userN_" and change **only the values that the function will load** _(T, R, S, Q)_.
 
 ## Increase the number of betting cells
 
