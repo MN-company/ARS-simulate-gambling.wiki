@@ -1,4 +1,5 @@
 Here are all the useful guides
 
-## https://github.com/MN-company/ARS-simulate-gambling/wiki/FAQ
 ***
+## [FAQ](https://github.com/MN-company/ARS-simulate-gambling/wiki/FAQ)
+## [Personalise your copy](https://github.com/MN-company/ARS-simulate-gambling/wiki/Personalise-your-Google-Sheets)
