@@ -1,4 +1,4 @@
-Here are all the useful guides
+This page is just a container of links to sub-pages of the wiki for more order.
 
 ***
 ## [FAQ](https://github.com/MN-company/ARS-simulate-gambling/wiki/FAQ)
